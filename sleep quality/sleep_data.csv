@@ -1,0 +1,11 @@
+sleep_duration,screen_time,exercise_minutes,caffeine,stress,sleep_quality
+7.5,30,45,Low,3,Good
+6.0,120,10,High,8,Poor
+8.0,20,60,None,2,Good
+5.5,180,0,High,9,Poor
+6.5,90,20,Moderate,6,Average
+7.0,45,40,Low,4,Good
+6.0,150,15,Moderate,7,Average
+5.0,200,0,High,9,Poor
+7.8,25,50,None,2,Good
+6.2,110,30,Low,5,Average
